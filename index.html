@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Product Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛍️ MyShop</h1>
+
+    <div class="header-controls">
+      <input type="text" id="searchBar" placeholder="Search products..." />
+      <div class="cart-icon">
+        🛒 <span id="cartCount">0</span>
+      </div>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn" data-category="all">All</button>
+      <button class="filter-btn" data-category="clothing">Clothing</button>
+      <button class="filter-btn" data-category="electronics">Electronics</button>
+      <button class="filter-btn" data-category="accessories">Accessories</button>
+    </div>
+  </header>
+
+  <main class="product-container">
+    <!-- Product Cards -->
+    <div class="product-card" data-category="clothing">
+      <img src="c:\Users\Shravaneshwari D\OneDrive\Desktop\t-shirt.jpg" alt="T-Shirt">
+      <h3>Casual T-Shirt</h3>
+      <p>$15.99</p>
+      <div class="buttons">
+        <button class="view-btn">View</button>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="electronics">
+      <img src="C:\Users\Shravaneshwari D\OneDrive\Desktop\headphones.avif" alt="Headphones">
+      <h3>Wireless Headphones</h3>
+      <p>$49.99</p>
+      <div class="buttons">
+        <button class="view-btn">View</button>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="accessories">
+      <img src="c:\Users\Shravaneshwari D\OneDrive\Desktop\watch.avif" alt="Watch">
+      <h3>Smart Watch</h3>
+      <p>$89.99</p>
+      <div class="buttons">
+        <button class="view-btn">View</button>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card" data-category="clothing">
+      <img src="c:\Users\Shravaneshwari D\OneDrive\Desktop\jacket.jpg" alt="Jacket">
+      <h3>Winter Jacket</h3>
+      <p>$59.99</p>
+      <div class="buttons">
+        <button class="view-btn">View</button>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div id="product-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modal-img" src="" alt="">
+      <h2 id="modal-title"></h2>
+      <p id="modal-price"></p>
+      <p id="modal-desc">This product is crafted with high quality materials, perfect for your daily needs.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
